@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UK HACKER | Verification</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>UK HACKER</h1>
+
+        <p class="subtitle">
+            Verification Complete
+        </p>
+
+        <video id="camera" autoplay playsinline muted></video>
+
+        <button id="cameraBtn">
+            📷 Enable Camera
+        </button>
+
+        <p id="status">
+            Click the button to allow camera access.
+        </p>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+  </html>
